@@ -1,0 +1,63 @@
+:root {
+  color-scheme: light dark;
+  --paper: #fffaf0;
+  --ink: #193a35;
+  --muted: #485f58;
+  --rule: #d9d0bd;
+  --accent: #7f4708;
+  font: 100%/1.65 system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #112927;
+    --ink: #f9f0df;
+    --muted: #c0cec2;
+    --rule: #47605a;
+    --accent: #ffd180;
+  }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); }
+header, main, footer {
+  max-width: 58rem;
+  margin-inline: auto;
+  padding-inline: clamp(1.2rem, 6vw, 4rem);
+}
+header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: .8rem 1.8rem;
+  padding-block: 1.5rem 1rem;
+  border-bottom: 1px solid var(--rule);
+}
+h1, h2, h3 { font-family: Georgia, serif; font-weight: 500; line-height: 1.35; }
+h1 { margin: 0; font-size: 2.1rem; }
+h2 { margin: 0 0 1rem; font-size: clamp(1.8rem, 5vw, 2.4rem); }
+h3 { margin: 1.6rem 0 .4rem; font-size: 1.45rem; }
+h4, p { margin: .4rem 0; }
+p + p { margin-top: .8rem; }
+section { padding-block: 2rem; border-bottom: 1px solid var(--rule); }
+section[id] { scroll-margin-block-start: 1rem; }
+.date, footer { color: var(--muted); }
+footer { padding-block: 1.5rem 2.5rem; }
+a, summary { color: var(--accent); }
+a { overflow-wrap: anywhere; text-underline-offset: .18em; }
+:is(a, summary):focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.sections { display: flex; flex-wrap: wrap; gap: .3rem 1.2rem; flex-basis: 100%; }
+.sections a, summary, .languages nav a { padding-block: .35rem; }
+.languages { max-width: 100%; }
+.languages summary { cursor: pointer; font-weight: 650; }
+.languages nav {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(8rem, 1fr));
+  gap: .25rem 1rem; width: min(29rem, 74vw); padding-block: .7rem;
+}
+.languages a[aria-current] { color: var(--ink); font-weight: 650; }
+ul { padding-inline-start: 1.4rem; }
+li { margin-block: .75rem; }
+@media (max-width: 32rem) {
+  header { align-items: start; }
+  .languages[open] { flex-basis: 100%; }
+  .languages nav { width: 100%; }
+}

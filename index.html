@@ -1,116 +1,79 @@
 <!doctype html>
-<html lang="tr">
+<html lang="tr" dir="ltr" data-language-entry>
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
-  <title>Nidadem · Gizlilik, destek ve kullanım koşulları / Privacy, support and terms</title>
-  <style>
-    :root { color-scheme: light dark; --paper:#fffaf0; --ink:#193a35; --muted:#495f58; --rule:#d9d0bd; --accent:#7f4708; font: 100%/1.6 system-ui,sans-serif; }
-    @media (prefers-color-scheme: dark) { :root { --paper:#112927; --ink:#f9f0df; --muted:#c0cec2; --rule:#47605a; --accent:#ffd180; } }
-    * { box-sizing:border-box }
-    body { margin:0; background:var(--paper); color:var(--ink) }
-    header,main,footer { max-width:66rem; margin:auto; padding:1.4rem clamp(1.1rem,4vw,3rem) }
-    header { display:flex; align-items:center; justify-content:space-between; gap:1rem; flex-wrap:wrap; border-bottom:1px solid var(--rule) }
-    h1,h2,h3 { font-family:Georgia,serif; line-height:1.15; font-weight:500 }
-    h1 { margin:0; font-size:2.2rem } h2 { font-size:clamp(1.7rem,4vw,2.4rem); margin:.4rem 0 1rem }
-    h3 { font-size:1.35rem; margin:1.5rem 0 .4rem } p { margin:.4rem 0 1rem }
-    a { color:var(--accent); text-decoration-thickness:.09em; text-underline-offset:.18em; overflow-wrap:anywhere }
-    a:focus-visible { outline:2px solid var(--accent); outline-offset:4px } nav { display:flex; gap:1rem; flex-wrap:wrap }
-    section[id] { scroll-margin-top:1rem } main>section { padding:1rem 0 2rem; border-bottom:1px solid var(--rule) }
-    .columns { display:grid; gap:0 2.4rem; grid-template-columns:1fr 1fr }
-    .lang { margin:1rem 0 0; font-weight:700; color:var(--muted) } small,footer { color:var(--muted) }
-    ul { padding-inline-start:1.3rem } li { margin:.45rem 0 }
-    @media (max-width:48rem) { .columns { display:block } .columns>section + section { margin-top:2rem; border-top:1px solid var(--rule) } }
-  </style>
+  <title>Nidadem · Gizlilik politikası · Destek · Kullanım koşulları</title>
+  <link rel="stylesheet" href="site.css">
+  <script defer src="dil.js"></script>
 </head>
 <body>
 <header>
-  <h1>Nidadem</h1>
-  <nav aria-label="Bölümler / Sections"><a href="#privacy">Gizlilik</a><a href="#support">Destek</a><a href="#terms">Koşullar</a><a href="#privacy-en" lang="en">Privacy</a><a href="#support-en" lang="en">Support</a><a href="#terms-en" lang="en">Terms</a></nav>
+  <h1><bdi>Nidadem</bdi></h1>
+  <details class="languages"><summary>Dil · <bdi>Türkçe</bdi></summary><nav aria-label="Dil"><a lang="tr" hreflang="tr" href="tr/" aria-current="true"><bdi>Türkçe</bdi></a><a lang="en" hreflang="en" href="en/"><bdi>English</bdi></a><a lang="ar" hreflang="ar" href="ar/"><bdi>العربية</bdi></a><a lang="de" hreflang="de" href="de/"><bdi>Deutsch</bdi></a><a lang="fr" hreflang="fr" href="fr/"><bdi>Français</bdi></a><a lang="es" hreflang="es" href="es/"><bdi>Español</bdi></a><a lang="id" hreflang="id" href="id/"><bdi>Bahasa Indonesia</bdi></a><a lang="ur" hreflang="ur" href="ur/"><bdi>اردو</bdi></a><a lang="bn" hreflang="bn" href="bn/"><bdi>বাংলা</bdi></a><a lang="ru" hreflang="ru" href="ru/"><bdi>Русский</bdi></a><a lang="zh" hreflang="zh" href="zh/"><bdi>简体中文</bdi></a><a lang="hi" hreflang="hi" href="hi/"><bdi>हिन्दी</bdi></a><a lang="pt" hreflang="pt" href="pt/"><bdi>Português</bdi></a><a lang="it" hreflang="it" href="it/"><bdi>Italiano</bdi></a><a lang="pl" hreflang="pl" href="pl/"><bdi>Polski</bdi></a><a lang="uk" hreflang="uk" href="uk/"><bdi>Українська</bdi></a><a lang="ro" hreflang="ro" href="ro/"><bdi>Română</bdi></a><a lang="nl" hreflang="nl" href="nl/"><bdi>Nederlands</bdi></a></nav></details>
+  <nav class="sections"><a href="#privacy">Gizlilik politikası</a><a href="#support">Destek</a><a href="#terms">Kullanım koşulları</a><a href="#privacy-en" lang="en">Privacy policy</a><a href="#support-en" lang="en">Support</a><a href="#terms-en" lang="en">Terms of use</a></nav>
 </header>
 <main>
-  <section id="privacy" aria-labelledby="privacy-title">
-    <h2 id="privacy-title">Gizlilik politikası <span lang="en">/ Privacy policy</span></h2>
-    <p><small>12 Aralık 2026 · <span lang="en">12 December 2026</span> · zero34labs</small></p>
-    <div class="columns">
-      <section lang="tr" aria-label="Türkçe gizlilik politikası">
-        <p class="lang">Türkçe</p>
-        <p>Nidadem ücretsiz, reklamsız ve aboneliksizdir. Hesap açmanız gerekmez. Uygulamada reklam kimliği, kullanıcı takibi veya analiz hizmeti kullanılmaz.</p>
-        <h3>Telefonunuzdaki bilgiler</h3>
-        <p>Şehriniz, diliniz, temanız, bildirim ve okuma ayarlarınız, son okuduğunuz ayet, yer imleri, kaza namazı ve zikir kayıtları uygulamanın cihazdaki alanında saklanır. Vakitler çevrimdışı hesaplanır. Hatırlatmaları telefonunuz planlar.</p>
-        <p>Şehri elle seçebilirsiniz. Yakındaki şehri bulmayı seçerseniz Nidadem, izin verdiğiniz konumu telefondaki şehir listesiyle karşılaştırır. Cihazınızın ölçtüğü koordinatları harici servislere göndermez.</p>
-        <h3>İnterneti kullanan özellikler</h3>
-        <ul>
-          <li><strong>Hava durumu.</strong> Başlangıçta kapalıdır. Açtığınızda Open-Meteo tahmin hazırlamak için seçtiğiniz şehir merkezinin iki ondalığa yuvarlanmış koordinatlarını ve saat dilimini alır. Son tahmin, saatiyle birlikte cihazda saklanır. Hava panelinden kapatmak yeni hava isteklerini durdurur. Sağlayıcı, IP adresi ve sorgulanan koordinatları içerebilen teknik günlükleri 90 güne kadar saklayabildiğini bildirir. <a href="https://open-meteo.com/en/terms">Open-Meteo politikası</a></li>
-          <li><strong>Aylık takvim.</strong> Takvim indirmeyi seçtiğinizde AlAdhan, seçili şehir merkezinin koordinatlarını, saat dilimini, hesaplama ayarlarını, yılı ve ayı alır. İndirilen saatler telefona kaydedilir. AlAdhan, istek verilerini hizmeti çalıştırmak için gerekenle sınırladığını ve teknik günlükleri en fazla 29 gün sakladığını bildirir. <a href="https://aladhan.com/credits-and-terms">AlAdhan gizlilik koşulları</a></li>
-          <li><strong>Sesli tilavet.</strong> Dinlemeye dokunduğunuzda cihazınız seçilen sure ve ayete ait kaydı <bdi>verses.quran.com</bdi> üzerinden ister. Ayetin kimliği ses dosyasının adresindedir. <a href="https://quran.com/privacy">Quran.com gizlilik politikası</a></li>
-        </ul>
-        <p>Bu servisler HTTPS bağlantısının kurulması için IP adresinizi görür. Dış kaynak bağlantılarına dokunduğunuzda açılan sitenin gizlilik politikası geçerlidir.</p>
-        <h3>Silme, yedekleme ve iletişim</h3>
-        <p>Yer imlerini okuyucudan kaldırabilirsiniz. Tüm yerel kayıtları temizlemek için Android’de uygulama depolamasındaki verileri temizleyin. iPhone’da <strong>Uygulamayı Sil</strong> seçeneğini kullanın. Telefonunuzun yedekleme veya cihaz aktarımı ayarları bu kayıtların bir kopyasını içerebilir. Saklanan yedekleri ilgili sistem hesabının ayarlarından yönetebilirsiniz.</p>
-        <p>Gizlilik soruları veya destek yazışmanızın silinmesini istemek için <a href="mailto:zero34labs@gmail.com">zero34labs@gmail.com</a> adresine yazın. Gönderdiğiniz adres ve mesaj, talebinizi yanıtlamak ve takip etmek için kullanılır. Bu destek sitesi GitHub Pages üzerinde barınır. GitHub, ziyaretçilerin IP adreslerini güvenlik amacıyla kaydeder. <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">GitHub Pages veri kullanımı</a></p>
-      </section>
-      <section id="privacy-en" lang="en" aria-label="English privacy policy">
-        <p class="lang">English</p>
-        <p>Nidadem is free, with no ads, subscriptions or account registration. The app does not use advertising identifiers, user tracking or analytics services.</p>
-        <h3>Information on your phone</h3>
-        <p>Your city, language, theme, notification and reading settings, last verse, bookmarks, missed-prayer counts and dhikr records are stored in the app’s space on your device. Prayer times are calculated offline. Your phone schedules reminders locally.</p>
-        <p>You can choose a city manually. If you ask Nidadem to find the nearest city, the app compares the location you allow with its on-device city list. It does not send the coordinates measured by your device to external services.</p>
-        <h3>Features that use the internet</h3>
-        <ul>
-          <li><strong>Weather.</strong> Off by default. When you turn it on, Open-Meteo receives the centre coordinates of your selected city rounded to two decimal places, and its time zone, to provide the forecast. The latest forecast and its time are saved on your device. Turning weather off in the weather panel stops new requests. The provider may keep technical logs containing IP addresses and requested coordinates for up to 90 days. <a href="https://open-meteo.com/en/terms">Open-Meteo policy</a></li>
-          <li><strong>Monthly timetable.</strong> When you choose to download a timetable, AlAdhan receives the selected city’s centre coordinates, time zone, calculation settings, year and month. The timetable is saved on your phone. AlAdhan says it keeps only the request data needed to operate the service and retains technical logs for up to 29 days. <a href="https://aladhan.com/credits-and-terms">AlAdhan privacy terms</a></li>
-          <li><strong>Recitation.</strong> When you tap play, your device requests the recording for the selected chapter and verse from <bdi>verses.quran.com</bdi>. The audio URL identifies the verse. <a href="https://quran.com/privacy">Quran.com privacy policy</a></li>
-        </ul>
-        <p>These services see your IP address to establish the HTTPS connection. When you follow an external source link, the destination site’s privacy policy applies.</p>
-        <h3>Deletion, backups and contact</h3>
-        <p>You can remove bookmarks in the reader. To clear all local records, clear the app’s storage in Android settings or choose <strong>Delete App</strong> on iPhone. Depending on your settings, operating system backups or device transfers may include these records. You can manage existing backups in your system account settings.</p>
-        <p>For privacy questions or to request deletion of a support exchange, write to <a href="mailto:zero34labs@gmail.com">zero34labs@gmail.com</a>. We use your email address and message to respond to and follow up on your request. This support site is hosted on GitHub Pages, which logs visitors’ IP addresses for security. <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">GitHub Pages data collection</a></p>
-      </section>
-    </div>
-  </section>
-  <section id="support" aria-labelledby="support-title">
-    <h2 id="support-title">Destek <span lang="en">/ Support</span></h2>
-    <div class="columns">
-      <section lang="tr" aria-label="Türkçe destek">
-        <p class="lang">Türkçe</p>
-        <p>Nidadem ile ilgili sorular, hata bildirimleri ve gizlilik talepleri için <a href="mailto:zero34labs@gmail.com">zero34labs@gmail.com</a> adresine yazabilirsiniz. Sorunu yeniden görebilmemiz için telefonunuzun modeli, sistem sürümü, uygulama sürümü ve hangi ekranda ne olduğunu belirtmeniz yeterlidir.</p>
-        <h3>Vakit bildirimi gelmediyse</h3>
-        <p>Uygulamadaki bildirimin ilgili vakit için açık olduğunu ve seçilen şehri kontrol edin. Telefon ayarlarında Nidadem’in bildirim ve ses izinlerine bakın. Android’de kesin alarm iznini, iPhone’da Odak ve sessiz mod ayarlarını da kontrol edin.</p>
-        <h3>Hava durumu güncellenmediyse</h3>
-        <p>Bugün ekranından hava panelini açın. Şehri ve gösterilen tahminin tarihini kontrol edin. İnternet bağlantısı geri geldiğinde panelden yenileyebilirsiniz.</p>
-      </section>
-      <section id="support-en" lang="en" aria-label="English support">
-        <p class="lang">English</p>
-        <p>Email <a href="mailto:zero34labs@gmail.com">zero34labs@gmail.com</a> for help, bug reports or privacy requests. To help us reproduce a problem, please include your phone model, operating system and app versions, and what happened on the screen you were using.</p>
-        <h3>If a prayer reminder is missing</h3>
-        <p>Check the selected city and whether the reminder is enabled for that prayer. Review Nidadem’s notification and sound permissions on your phone. On Android, check exact alarm access. On iPhone, check Focus and silent mode.</p>
-        <h3>If the weather has not updated</h3>
-        <p>Open the weather panel on the Today screen and check the city and forecast time. You can refresh it after reconnecting to the internet.</p>
-      </section>
-    </div>
-  </section>
-  <section id="terms" aria-labelledby="terms-title">
-    <h2 id="terms-title">Kullanım koşulları <span lang="en">/ Terms of use</span></h2>
-    <div class="columns">
-      <section lang="tr" aria-label="Türkçe kullanım koşulları">
-        <p class="lang">Türkçe</p>
-        <p>Nidadem’i ücretsiz kullanabilir, namaz vakitlerini takip edebilir, kütüphanedeki metinleri okuyabilir ve tilavetleri kişisel olarak dinleyebilirsiniz.</p>
-        <p>Mealler, okunuşlar, ses kayıtları ve yazı tipleri kendi hak sahiplerinin kullanım koşullarına tabidir. Bir içeriği uygulama dışında kullanmak veya paylaşmak isterseniz kütüphanedeki kaynak künyesine ve lisansına bakın. Lisansın gerektirdiği kaynak ve eser sahibi bilgilerini koruyun.</p>
-        <p>Mişârî el-Afâsî’nin ayet kayıtları oynat düğmesine dokunduğunuzda doğrudan Quran Foundation sunucusundan dinlenir. Bu kayıtları kişisel dinleme için kullanabilirsiniz. Kayıtların başka bir sunucuda yeniden yayımlanması sağlayıcının koşullarınca yasaktır. <a href="https://api-docs.quran.foundation/legal/developer-terms/">Quran Foundation kullanım koşulları</a></p>
-        <p>Bir eser künyesi, lisans veya uygulamanın kullanımı hakkında sorunuz varsa <a href="mailto:zero34labs@gmail.com">zero34labs@gmail.com</a> adresine yazabilirsiniz.</p>
-      </section>
-      <section lang="en" id="terms-en" aria-label="English terms of use">
-        <p class="lang">English</p>
-        <p>You can use Nidadem free of charge to check prayer times, read the texts in the library and listen to recitation for personal use.</p>
-        <p>Translations, transliterations, recordings and fonts are subject to their rights holders’ terms. If you want to use or share content outside the app, check its source credit and licence in the library. Keep any attribution required by that licence.</p>
-        <p>When you tap play, Mishary Alafasy’s verse recordings stream directly from Quran Foundation’s audio host. The recordings are available for personal listening. The provider’s terms prohibit rehosting them on another server. <a href="https://api-docs.quran.foundation/legal/developer-terms/">Quran Foundation terms</a></p>
-        <p>For questions about a credit, a licence or using the app, email <a href="mailto:zero34labs@gmail.com">zero34labs@gmail.com</a>.</p>
-      </section>
-    </div>
-  </section>
+<section lang="tr" id="privacy" aria-labelledby="privacy-title">
+<h2 id="privacy-title">Gizlilik politikası</h2>
+<p class="date"><time datetime="2026-12-12">12 Aralık 2026</time> · zero34labs</p>
+<p>Nidadem ücretsiz, reklamsız ve aboneliksizdir. Hesap açmanız gerekmez. Uygulamada reklam kimliği, kullanıcı takibi veya analiz hizmeti kullanılmaz.</p>
+<h3>Telefonunuzdaki bilgiler</h3>
+<p>Şehriniz, diliniz, temanız, bildirim ve okuma ayarlarınız, son okuduğunuz ayet, yer imleri, kaza namazı ve zikir kayıtları uygulamanın cihazdaki alanında saklanır. Vakitler çevrimdışı hesaplanır. Hatırlatmaları telefonunuz planlar.</p>
+<p>Şehri elle seçebilirsiniz. Yakındaki şehri bulmayı seçerseniz Nidadem, izin verdiğiniz konumu telefondaki şehir listesiyle karşılaştırır. Cihazınızın ölçtüğü koordinatları harici servislere göndermez.</p>
+<h3>İnterneti kullanan özellikler</h3>
+<ul><li><h4>Hava durumu</h4><p>Başlangıçta kapalıdır. Açtığınızda Open-Meteo tahmin hazırlamak için seçtiğiniz şehir merkezinin iki ondalığa yuvarlanmış koordinatlarını ve saat dilimini alır. Son tahmin, saatiyle birlikte cihazda saklanır. Hava panelinden kapatmak yeni hava isteklerini durdurur. Sağlayıcı, IP adresi ve sorgulanan koordinatları içerebilen teknik günlükleri 90 güne kadar saklayabildiğini bildirir. <a href="https://open-meteo.com/en/terms">Open-Meteo politikası</a></p></li><li><h4>Aylık takvim</h4><p>Takvim indirmeyi seçtiğinizde AlAdhan, seçili şehir merkezinin koordinatlarını, saat dilimini, hesaplama ayarlarını, yılı ve ayı alır. İndirilen saatler telefona kaydedilir. AlAdhan, istek verilerini hizmeti çalıştırmak için gerekenle sınırladığını ve teknik günlükleri en fazla 29 gün sakladığını bildirir. <a href="https://aladhan.com/credits-and-terms">AlAdhan gizlilik koşulları</a></p></li><li><h4>Sesli tilavet</h4><p>Dinlemeye dokunduğunuzda cihazınız seçilen sure ve ayete ait kaydı <bdi dir="ltr">verses.quran.com</bdi> üzerinden ister. Ayetin kimliği ses dosyasının adresindedir. <a href="https://quran.com/privacy">Quran.com gizlilik politikası</a></p></li></ul>
+<p>Bu servisler HTTPS bağlantısının kurulması için IP adresinizi görür. Dış kaynak bağlantılarına dokunduğunuzda açılan sitenin gizlilik politikası geçerlidir.</p>
+<h3>Silme, yedekleme ve iletişim</h3>
+<p>Yer imlerini okuyucudan kaldırabilirsiniz. Tüm yerel kayıtları temizlemek için Android’de uygulama depolamasındaki verileri temizleyin. iPhone’da Uygulamayı Sil seçeneğini kullanın. Telefonunuzun yedekleme veya cihaz aktarımı ayarları bu kayıtların bir kopyasını içerebilir. Saklanan yedekleri ilgili sistem hesabının ayarlarından yönetebilirsiniz.</p>
+<p>Gizlilik soruları veya destek yazışmanızın silinmesini istemek için <a href="mailto:zero34labs@gmail.com"><bdi dir="ltr">zero34labs@gmail.com</bdi></a> adresine yazın. Gönderdiğiniz adres ve mesaj, talebinizi yanıtlamak ve takip etmek için kullanılır. Bu destek sitesi GitHub Pages üzerinde barınır. GitHub, ziyaretçilerin IP adreslerini güvenlik amacıyla kaydeder. <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">GitHub Pages veri kullanımı</a></p>
+</section>
+<section lang="tr" id="support" aria-labelledby="support-title">
+<h2 id="support-title">Destek</h2>
+<p>Nidadem ile ilgili sorular, hata bildirimleri ve gizlilik talepleri için <a href="mailto:zero34labs@gmail.com"><bdi dir="ltr">zero34labs@gmail.com</bdi></a> adresine yazabilirsiniz. Sorunu yeniden görebilmemiz için telefonunuzun modeli, sistem sürümü, uygulama sürümü ve hangi ekranda ne olduğunu belirtmeniz yeterlidir.</p>
+<h3>Vakit bildirimi gelmediyse</h3>
+<p>Uygulamadaki bildirimin ilgili vakit için açık olduğunu ve seçilen şehri kontrol edin. Telefon ayarlarında Nidadem’in bildirim ve ses izinlerine bakın. Android’de kesin alarm iznini, iPhone’da Odak ve sessiz mod ayarlarını da kontrol edin.</p>
+<h3>Hava durumu güncellenmediyse</h3>
+<p>Bugün ekranından hava panelini açın. Şehri ve gösterilen tahminin tarihini kontrol edin. İnternet bağlantısı geri geldiğinde panelden yenileyebilirsiniz.</p>
+</section>
+<section lang="tr" id="terms" aria-labelledby="terms-title">
+<h2 id="terms-title">Kullanım koşulları</h2>
+<p>Nidadem’i ücretsiz kullanabilir, namaz vakitlerini takip edebilir, kütüphanedeki metinleri okuyabilir ve tilavetleri kişisel olarak dinleyebilirsiniz.</p>
+<p>Mealler, okunuşlar, ses kayıtları ve yazı tipleri kendi hak sahiplerinin kullanım koşullarına tabidir. Bir içeriği uygulama dışında kullanmak veya paylaşmak isterseniz kütüphanedeki kaynak künyesine ve lisansına bakın. Lisansın gerektirdiği kaynak ve eser sahibi bilgilerini koruyun.</p>
+<p>Mişârî el-Afâsî’nin ayet kayıtları oynat düğmesine dokunduğunuzda doğrudan Quran Foundation sunucusundan dinlenir. Bu kayıtları kişisel dinleme için kullanabilirsiniz. Kayıtların başka bir sunucuda yeniden yayımlanması sağlayıcının koşullarınca yasaktır. <a href="https://api-docs.quran.foundation/legal/developer-terms/">Quran Foundation kullanım koşulları</a></p>
+<p>Bir eser künyesi, lisans veya uygulamanın kullanımı hakkında sorunuz varsa <a href="mailto:zero34labs@gmail.com"><bdi dir="ltr">zero34labs@gmail.com</bdi></a> adresine yazabilirsiniz.</p>
+</section>
+<section lang="en" id="privacy-en" aria-labelledby="privacy-en-title">
+<h2 id="privacy-en-title">Privacy policy</h2>
+<p class="date"><time datetime="2026-12-12">12 December 2026</time> · zero34labs</p>
+<p>Nidadem is free, with no ads, subscriptions or account registration. The app does not use advertising identifiers, user tracking or analytics services.</p>
+<h3>Information on your phone</h3>
+<p>Your city, language, theme, notification and reading settings, last verse, bookmarks, missed-prayer counts and dhikr records are stored in the app’s space on your device. Prayer times are calculated offline. Your phone schedules reminders locally.</p>
+<p>You can choose a city manually. If you ask Nidadem to find the nearest city, the app compares the location you allow with its on-device city list. It does not send the coordinates measured by your device to external services.</p>
+<h3>Features that use the internet</h3>
+<ul><li><h4>Weather</h4><p>Off by default. When you turn it on, Open-Meteo receives the centre coordinates of your selected city rounded to two decimal places, and its time zone, to provide the forecast. The latest forecast and its time are saved on your device. Turning weather off in the weather panel stops new requests. The provider may keep technical logs containing IP addresses and requested coordinates for up to 90 days. <a href="https://open-meteo.com/en/terms">Open-Meteo policy</a></p></li><li><h4>Monthly timetable</h4><p>When you choose to download a timetable, AlAdhan receives the selected city’s centre coordinates, time zone, calculation settings, year and month. The timetable is saved on your phone. AlAdhan says it keeps only the request data needed to operate the service and retains technical logs for up to 29 days. <a href="https://aladhan.com/credits-and-terms">AlAdhan privacy terms</a></p></li><li><h4>Recitation</h4><p>When you tap play, your device requests the recording for the selected chapter and verse from <bdi dir="ltr">verses.quran.com</bdi>. The audio URL identifies the verse. <a href="https://quran.com/privacy">Quran.com privacy policy</a></p></li></ul>
+<p>These services see your IP address to establish the HTTPS connection. When you follow an external source link, the destination site’s privacy policy applies.</p>
+<h3>Deletion, backups and contact</h3>
+<p>You can remove bookmarks in the reader. To clear all local records, clear the app’s storage in Android settings or choose Delete App on iPhone. Depending on your settings, operating system backups or device transfers may include these records. You can manage existing backups in your system account settings.</p>
+<p>For privacy questions or to request deletion of a support exchange, write to <a href="mailto:zero34labs@gmail.com"><bdi dir="ltr">zero34labs@gmail.com</bdi></a>. We use your email address and message to respond to and follow up on your request. This support site is hosted on GitHub Pages, which logs visitors’ IP addresses for security. <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">GitHub Pages data collection</a></p>
+</section>
+<section lang="en" id="support-en" aria-labelledby="support-en-title">
+<h2 id="support-en-title">Support</h2>
+<p>Email <a href="mailto:zero34labs@gmail.com"><bdi dir="ltr">zero34labs@gmail.com</bdi></a> for help, bug reports or privacy requests. To help us reproduce a problem, please include your phone model, operating system and app versions, and what happened on the screen you were using.</p>
+<h3>If a prayer reminder is missing</h3>
+<p>Check the selected city and whether the reminder is enabled for that prayer. Review Nidadem’s notification and sound permissions on your phone. On Android, check exact alarm access. On iPhone, check Focus and silent mode.</p>
+<h3>If the weather has not updated</h3>
+<p>Open the weather panel on the Today screen and check the city and forecast time. You can refresh it after reconnecting to the internet.</p>
+</section>
+<section lang="en" id="terms-en" aria-labelledby="terms-en-title">
+<h2 id="terms-en-title">Terms of use</h2>
+<p>You can use Nidadem free of charge to check prayer times, read the texts in the library and listen to recitation for personal use.</p>
+<p>Translations, transliterations, recordings and fonts are subject to their rights holders’ terms. If you want to use or share content outside the app, check its source credit and licence in the library. Keep any attribution required by that licence.</p>
+<p>When you tap play, Mishary Alafasy’s verse recordings stream directly from Quran Foundation’s audio host. The recordings are available for personal listening. The provider’s terms prohibit rehosting them on another server. <a href="https://api-docs.quran.foundation/legal/developer-terms/">Quran Foundation terms</a></p>
+<p>For questions about a credit, a licence or using the app, email <a href="mailto:zero34labs@gmail.com"><bdi dir="ltr">zero34labs@gmail.com</bdi></a>.</p>
+</section>
 </main>
-<footer>Nidadem · zero34labs</footer>
+<footer><bdi>Nidadem · zero34labs</bdi></footer>
 </body>
 </html>
