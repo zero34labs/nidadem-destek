@@ -17,7 +17,7 @@
   }
 }
 * { box-sizing: border-box; }
-body { margin: 0; background: var(--paper); color: var(--ink); }
+body { margin: 0; background: var(--paper); color: var(--ink); overflow-wrap: anywhere; }
 header, main, footer {
   max-width: 58rem;
   margin-inline: auto;
