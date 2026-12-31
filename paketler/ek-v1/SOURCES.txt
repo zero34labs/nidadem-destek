@@ -1,0 +1,202 @@
+Nidadem · Supplementary audio and Madinah highlighting data
+
+Recitation by Muhammad Jumah for OpenDua.
+OpenDua dataset v0.0.5 (https://opendua.org), by Ihsan Labs at the Human Development Fund. Based on Hisn al-Muslim by Sa'id ibn Ali ibn Wahf al-Qahtani. OpenDua editorial text, dataset structure and the recitation by Muhammad Jumah are licensed CC BY 4.0. OpenDua makes no ownership claim over the underlying religious texts.
+https://creativecommons.org/licenses/by/4.0/
+https://opendua.org/licence/audio
+https://opendua.org/licence/data
+
+OpenDua audio v0.0.3. Nidadem selected excerpts, converted WAV clips
+to MP3 and prepared text adaptations, reading aids and timing information.
+No endorsement by the source organisations is implied.
+
+Z14-29 · Unknown author · Wikimedia Commons · CC0 1.0 · Al-Hakam
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Z14 · Names of Allah, except Z14-1 (OpenDua) and Z14-29 (CC0), as specified below
+Voice: Mirza Abid Ali Baig · Graphic Junction
+Wikimedia Commons credits: Mohammed Sadiq, Eesa Inoon (see individual files)
+The individual recordings and their trimmed, re-encoded versions are
+available under CC BY-SA 4.0. Nidadem adjusted the sequence and timings.
+https://creativecommons.org/licenses/by-sa/4.0/
+MP3 collection and its original notice:
+https://github.com/soachishti/Asma-ul-Husna/tree/b87ad4c56c0f055180f27bd0521b45f0df7ea843/audio
+Asma ul Husna (data)
+Text, Quran References and Audio of Asma ul Husna.
+
+Colleced on 16 June 2015
+
+Copyright (c) 2013, soachishti (soachishti@outlook.com).
+All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are met:
+    * Redistributions of source code must retain the above copyright
+      notice, this list of conditions and the following disclaimer.
+    * Redistributions in binary form must reproduce the above copyright
+      notice, this list of conditions and the following disclaimer in the
+      documentation and/or other materials provided with the distribution.
+
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND
+ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED
+WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+DISCLAIMED. IN NO EVENT SHALL SOAChishti BE LIABLE FOR ANY
+DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES
+(INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;
+LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND
+ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+Source pages and time ranges in milliseconds
+N17 · 0–130410 · https://opendua.org/dua/beginning-of-the-prayer-3
+O13-3 · 0–24149 · https://opendua.org/dua/morning-and-evening-14
+O15-1 · 0–28500 · https://opendua.org/dua/morning-and-evening-8
+Z04-1 · 0–49634 · https://opendua.org/dua/morning-and-evening-5
+Z11-1 · 0–64472 · https://opendua.org/dua/recite-blessings-on-the-prophet-after-the-tashahhud-1
+Z14-1 · 1027–3597 · https://opendua.org/dua/anguish-4
+Z14-10 · 620–2650 · Mohammed Sadiq · https://commons.wikimedia.org/wiki/File:09-al-jabbar.ogg
+Z14-11 · 480–2530 · Mohammed Sadiq · https://commons.wikimedia.org/wiki/File:10-al-mutakabbir.ogg
+Z14-12 · 580–2590 · Mohammed Sadiq · https://commons.wikimedia.org/wiki/File:11-al-khaliq.ogg
+Z14-13 · 450–2490 · Mohammed Sadiq · https://commons.wikimedia.org/wiki/File:12-al-bari.ogg
+Z14-14 · 500–2330 · Mohammed Sadiq · https://commons.wikimedia.org/wiki/File:13-al-musawwir.ogg
+Z14-15 · 590–2690 · Mohammed Sadiq · https://commons.wikimedia.org/wiki/File:14-al-ghaffar.ogg
+Z14-16 · 550–2710 · Mohammed Sadiq · https://commons.wikimedia.org/wiki/File:15-al-qahhar.ogg
+Z14-17 · 540–2640 · Mohammed Sadiq · https://commons.wikimedia.org/wiki/File:16-al-wahhab.ogg
+Z14-18 · 540–2610 · Mohammed Sadiq · https://commons.wikimedia.org/wiki/File:17-ar-razzaq.ogg
+Z14-19 · 460–2190 · Mohammed Sadiq · https://commons.wikimedia.org/wiki/File:18-al-fattah.ogg
+Z14-2 · 780–2820 · Mohammed Sadiq · https://commons.wikimedia.org/wiki/File:01-ar-rahman.ogg
+Z14-20 · 420–2390 · Mohammed Sadiq · https://commons.wikimedia.org/wiki/File:19-al-alim.ogg
+Z14-21 · 350–1980 · Mohammed Sadiq · https://commons.wikimedia.org/wiki/File:20-al-qabid.ogg
+Z14-22 · 390–2190 · Mohammed Sadiq · https://commons.wikimedia.org/wiki/File:21-al-basit.ogg
+Z14-23 · 420–2340 · Mohammed Sadiq · https://commons.wikimedia.org/wiki/File:22-al-khafid.ogg
+Z14-24 · 460–2280 · Mohammed Sadiq · https://commons.wikimedia.org/wiki/File:23-ar-rafi.ogg
+Z14-25 · 510–2030 · Mohammed Sadiq · https://commons.wikimedia.org/wiki/File:24-al-muizz.ogg
+Z14-26 · 490–2070 · Mohammed Sadiq · https://commons.wikimedia.org/wiki/File:25-al-mudhill.ogg
+Z14-27 · 520–2100 · Mohammed Sadiq · https://commons.wikimedia.org/wiki/File:26-as-sami.ogg
+Z14-28 · 520–2320 · Mohammed Sadiq · https://commons.wikimedia.org/wiki/File:27-al-basir.ogg
+Z14-29 · 0–1080 · https://commons.wikimedia.org/wiki/File:Ar-%D8%A7%D9%84%D8%AD%D9%83%D9%85.oga
+Z14-3 · 605–2690 · Mohammed Sadiq · https://commons.wikimedia.org/wiki/File:02-ar-rahim.ogg
+Z14-30 · 630–2010 · Mohammed Sadiq · https://commons.wikimedia.org/wiki/File:29-al-adl.ogg
+Z14-31 · 470–2360 · Mohammed Sadiq · https://commons.wikimedia.org/wiki/File:30-al-latif.ogg
+Z14-32 · 310–2300 · Mohammed Sadiq · https://commons.wikimedia.org/wiki/File:31-al-khabir.ogg
+Z14-33 · 370–2370 · Mohammed Sadiq · https://commons.wikimedia.org/wiki/File:32-al-halim.ogg
+Z14-34 · 370–2530 · Mohammed Sadiq · https://commons.wikimedia.org/wiki/File:33-al-azim.ogg
+Z14-35 · 420–2500 · Mohammed Sadiq · https://commons.wikimedia.org/wiki/File:34-al-ghafur.ogg
+Z14-36 · 470–2570 · Mohammed Sadiq · https://commons.wikimedia.org/wiki/File:35-ash-shakur.ogg
+Z14-37 · 500–2010 · Mohammed Sadiq · https://commons.wikimedia.org/wiki/File:36-al-ali.ogg
+Z14-38 · 640–2540 · Mohammed Sadiq · https://commons.wikimedia.org/wiki/File:37_al-kabir.ogg
+Z14-39 · 420–2390 · Mohammed Sadiq · https://commons.wikimedia.org/wiki/File:38-al-hafiz.ogg
+Z14-4 · 790–1990 · Mohammed Sadiq · https://commons.wikimedia.org/wiki/File:03-al-malik.ogg
+Z14-40 · 280–2230 · Mohammed Sadiq · https://commons.wikimedia.org/wiki/File:39-al-muqit.ogg
+Z14-41 · 340–2330 · Mohammed Sadiq · https://commons.wikimedia.org/wiki/File:40-al-hasib.ogg
+Z14-42 · 450–2340 · Mohammed Sadiq · https://commons.wikimedia.org/wiki/File:41-al-jalil.ogg
+Z14-43 · 420–2600 · Mohammed Sadiq · https://commons.wikimedia.org/wiki/File:42_al-karim.ogg
+Z14-44 · 380–2290 · Mohammed Sadiq · https://commons.wikimedia.org/wiki/File:43-ar-raqib.ogg
+Z14-45 · 430–2330 · Mohammed Sadiq · https://commons.wikimedia.org/wiki/File:44-al-mujib.ogg
+Z14-46 · 320–1960 · Mohammed Sadiq · https://commons.wikimedia.org/wiki/File:45-al-wasi.ogg
+Z14-47 · 430–2450 · Mohammed Sadiq · https://commons.wikimedia.org/wiki/File:46-al-hakim.ogg
+Z14-48 · 540–2420 · Mohammed Sadiq · https://commons.wikimedia.org/wiki/File:47-al-wadud.ogg
+Z14-49 · 430–2330 · Mohammed Sadiq · https://commons.wikimedia.org/wiki/File:48-al-majid.ogg
+Z14-5 · 590–2580 · Eesa Inoon · https://commons.wikimedia.org/wiki/File:04-al-quddus.ogg
+Z14-50 · 300–1880 · Mohammed Sadiq · https://commons.wikimedia.org/wiki/File:49_al-baith.ogg
+Z14-51 · 290–2300 · Mohammed Sadiq · https://commons.wikimedia.org/wiki/File:50-ash-shahid.ogg
+Z14-52 · 200–1600 · Mohammed Sadiq · https://commons.wikimedia.org/wiki/File:51-al-haqq.ogg
+Z14-53 · 220–2170 · Mohammed Sadiq · https://commons.wikimedia.org/wiki/File:52-al-wakil.ogg
+Z14-54 · 330–1860 · Mohammed Sadiq · https://commons.wikimedia.org/wiki/File:53-al-qawi.ogg
+Z14-55 · 250–2390 · Mohammed Sadiq · https://commons.wikimedia.org/wiki/File:54-al-matin.ogg
+Z14-56 · 350–2020 · Mohammed Sadiq · https://commons.wikimedia.org/wiki/File:55-al-wali.ogg
+Z14-57 · 350–2430 · Mohammed Sadiq · https://commons.wikimedia.org/wiki/File:56-al-hamid.ogg
+Z14-58 · 310–2000 · Mohammed Sadiq · https://commons.wikimedia.org/wiki/File:57-al-muhsi.ogg
+Z14-59 · 330–2020 · Mohammed Sadiq · https://commons.wikimedia.org/wiki/File:58-al-mubdi.ogg
+Z14-6 · 820–2730 · Eesa Inoon · https://commons.wikimedia.org/wiki/File:05-as-salam.ogg
+Z14-60 · 290–2090 · Mohammed Sadiq · https://commons.wikimedia.org/wiki/File:59-al-muid.ogg
+Z14-61 · 210–1900 · Mohammed Sadiq · https://commons.wikimedia.org/wiki/File:60-al-muhyi.ogg
+Z14-62 · 210–2010 · Mohammed Sadiq · https://commons.wikimedia.org/wiki/File:61-al-mumit.ogg
+Z14-63 · 230–1520 · Mohammed Sadiq · https://commons.wikimedia.org/wiki/File:62-al-hayy.ogg
+Z14-64 · 140–2440 · Mohammed Sadiq · https://commons.wikimedia.org/wiki/File:63-al-qayyum.ogg
+Z14-65 · 240–1900 · Mohammed Sadiq · https://commons.wikimedia.org/wiki/File:64-al-wajid.ogg
+Z14-66 · 160–1950 · Mohammed Sadiq · https://commons.wikimedia.org/wiki/File:65-al-majid.ogg
+Z14-67 · 80–1900 · Mohammed Sadiq · https://commons.wikimedia.org/wiki/File:66-al-wahid.ogg
+Z14-68 · 260–1590 · Mohammed Sadiq · https://commons.wikimedia.org/wiki/File:68-as-samad.ogg
+Z14-69 · 150–1970 · Mohammed Sadiq · https://commons.wikimedia.org/wiki/File:69-al-qadir.ogg
+Z14-7 · 710–2240 · Mohammed Sadiq · https://commons.wikimedia.org/wiki/File:06-al-mumin.ogg
+Z14-70 · 220–1970 · Mohammed Sadiq · https://commons.wikimedia.org/wiki/File:70-al-muqtadir.ogg
+Z14-71 · 150–1850 · Mohammed Sadiq · https://commons.wikimedia.org/wiki/File:71-al-muqaddim.ogg
+Z14-72 · 210–1960 · Mohammed Sadiq · https://commons.wikimedia.org/wiki/File:72-al-muakhkhir.ogg
+Z14-73 · 250–1850 · Mohammed Sadiq · https://commons.wikimedia.org/wiki/File:73-al-awwal.ogg
+Z14-74 · 200–2010 · Mohammed Sadiq · https://commons.wikimedia.org/wiki/File:74-al-akhir.ogg
+Z14-75 · 60–1990 · Mohammed Sadiq · https://commons.wikimedia.org/wiki/File:75-az-zahir.ogg
+Z14-76 · 100–1920 · Mohammed Sadiq · https://commons.wikimedia.org/wiki/File:76-al-batin.ogg
+Z14-77 · 180–2000 · Mohammed Sadiq · https://commons.wikimedia.org/wiki/File:77-al-wali.ogg
+Z14-79 · 240–1450 · Mohammed Sadiq · https://commons.wikimedia.org/wiki/File:79-al-barr.ogg
+Z14-8 · 720–2650 · Mohammed Sadiq · https://commons.wikimedia.org/wiki/File:07-al-muhaymin.ogg
+Z14-80 · 0–2010 · Mohammed Sadiq · https://commons.wikimedia.org/wiki/File:80-at-tawwab.ogg
+Z14-81 · 140–2370 · Mohammed Sadiq · https://commons.wikimedia.org/wiki/File:81-al-muntaqim.ogg
+Z14-82 · 150–1890 · Mohammed Sadiq · https://commons.wikimedia.org/wiki/File:82-al-afuw.ogg
+Z14-83 · 280–2280 · Mohammed Sadiq · https://commons.wikimedia.org/wiki/File:83-ar-rauf.ogg
+Z14-84 · 60–2300 · Mohammed Sadiq · https://commons.wikimedia.org/wiki/File:84-malik-ul-mulk.ogg
+Z14-85 · 150–4390 · Mohammed Sadiq · https://commons.wikimedia.org/wiki/File:85-dhul-jalaal-wal-ikraam.ogg
+Z14-86 · 160–1920 · Mohammed Sadiq · https://commons.wikimedia.org/wiki/File:86-al-muqsit.ogg
+Z14-87 · 190–2000 · Mohammed Sadiq · https://commons.wikimedia.org/wiki/File:87-al-jame.ogg
+Z14-88 · 140–1770 · Mohammed Sadiq · https://commons.wikimedia.org/wiki/File:88-al-ghani.ogg
+Z14-89 · 200–2070 · Mohammed Sadiq · https://commons.wikimedia.org/wiki/File:89-al-mughni.ogg
+Z14-9 · 680–2560 · Mohammed Sadiq · https://commons.wikimedia.org/wiki/File:08-al-aziz.ogg
+Z14-90 · 0–1810 · Mohammed Sadiq · https://commons.wikimedia.org/wiki/File:90-al-mani.ogg
+Z14-91 · 30–2040 · Mohammed Sadiq · https://commons.wikimedia.org/wiki/File:91-ad-darr.ogg
+Z14-92 · 30–1840 · Mohammed Sadiq · https://commons.wikimedia.org/wiki/File:92-an-nafi.ogg
+Z14-93 · 0–1880 · Mohammed Sadiq · https://commons.wikimedia.org/wiki/File:93-an-nur.ogg
+Z14-94 · 60–1920 · Mohammed Sadiq · https://commons.wikimedia.org/wiki/File:94-al-hadi.ogg
+Z14-95 · 170–1670 · Mohammed Sadiq · https://commons.wikimedia.org/wiki/File:95-al-badi.ogg
+Z14-96 · 190–1960 · Mohammed Sadiq · https://commons.wikimedia.org/wiki/File:96-al-baqi.ogg
+Z14-97 · 80–1860 · Mohammed Sadiq · https://commons.wikimedia.org/wiki/File:97-al-warith.ogg
+Z14-98 · 0–1910 · Mohammed Sadiq · https://commons.wikimedia.org/wiki/File:98-ar-rashid.ogg
+Z14-99 · 50–2150 · Mohammed Sadiq · https://commons.wikimedia.org/wiki/File:99-as-sabur.ogg
+
+medine_takip.bin.gz · Verse and word positions only. No page images.
+Medine Mushafı · Hafs rivayeti · Hicri 1441 sayfa düzeni
+Kral Fehd Kur’ân-ı Kerîm Basım Kompleksi
+Kaynak ve yazılımlarda ücretsiz kullanım koşulları
+https://qurancomplex.gov.sa/mushaf-printing
+
+Nidadem, bu baskının quran-ws tarafından sayısallaştırılan 001–604
+vektör sayfalarını isteğe bağlı indirir. Birinci sayfa, çevrimdışı
+önizleme için ayrıca uygulamada bulunur. Yazı ve zemin renkleri
+okurun seçtiği sayfa temasına göre değişir.
+Ayetlerin sayfa numaraları aynı sayısallaştırmanın 6.236 ayetlik dizininden geliyor.
+Sabit sürüm ad3dfc17a2853635e3ed566ebce9f6d3cad8d478
+https://github.com/quran-ws/quran-svg/tree/ad3dfc17a2853635e3ed566ebce9f6d3cad8d478/mushafs/hafs/kfqc
+https://github.com/quran-ws/quran-svg/blob/ad3dfc17a2853635e3ed566ebce9f6d3cad8d478/NOTICE.md
+https://github.com/quran-ws/quran-svg/blob/ad3dfc17a2853635e3ed566ebce9f6d3cad8d478/docs/PROVENANCE.md
+
+quran-ws katkıları CC BY 4.0 kapsamındadır. Kaynak baskının sayfa görselleri
+Kral Fehd Kompleksi’nin kendi kullanım koşullarına tabidir.
+https://creativecommons.org/licenses/by/4.0/
+
+Takip katmanı, özgün sayfalardaki ayet sınırları ile sözcük
+konumlarını Nidadem metnine eşler. Sayfa ve sıra kontrolünde
+quran-qcf4 1.1.0 JSON verileri kullanılmıştır.
+https://github.com/MohamadHajjRabee/quran-qcf4
+
+MIT License
+
+Copyright (c) 2026 Mohamad Hajj Rabee
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
