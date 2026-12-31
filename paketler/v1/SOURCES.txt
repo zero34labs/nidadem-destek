@@ -1,0 +1,87 @@
+Nidadem — audio and word timing data · v1
+
+Daily supplications · 39 MP3 files
+
+Recitation by Muhammad Jumah for OpenDua.
+OpenDua dataset v0.0.5 (https://opendua.org), by Ihsan Labs at the Human Development Fund. Based on Hisn al-Muslim by Sa'id ibn Ali ibn Wahf al-Qahtani. OpenDua editorial text, dataset structure and the recitation by Muhammad Jumah are licensed CC BY 4.0. OpenDua makes no ownership claim over the underlying religious texts.
+https://creativecommons.org/licenses/by/4.0/
+https://opendua.org/licence/audio
+https://opendua.org/licence/data
+
+OpenDua audio v0.0.3. Nidadem selected excerpts, converted WAV clips
+to MP3 and prepared text adaptations, reading aids and timing information.
+No endorsement by the source organisations is implied.
+
+G01-1 · 0–78050 · https://opendua.org/dua/morning-and-evening-3
+G02-1 · 0–83251 · https://opendua.org/dua/morning-and-evening-3
+G03-1 · 0–16006 · https://opendua.org/dua/when-you-wake-up-1
+G04-1 · 0–5699 · https://opendua.org/dua/before-sleeping-7
+G05-1 · 0–20382 · https://opendua.org/dua/if-you-stir-in-the-night
+G06-1 · 0–21677 · https://opendua.org/dua/if-you-are-afraid-to-go-to-sleep-or-feel-lonely-and-depressed
+G07-1 · 0–13690 · https://opendua.org/dua/when-getting-dressed
+G08-1 · 0–18501 · https://opendua.org/dua/when-putting-on-new-clothes
+G09-1 · 0–9873 · https://opendua.org/dua/entering-the-restroom
+G10-1 · 0–1645 · https://opendua.org/dua/leaving-the-restroom
+G11-1 · 0–13605 · https://opendua.org/dua/when-leaving-the-home-1
+G12-1 · 0–14415 · https://opendua.org/dua/when-entering-the-home
+G13-1 · 0–2059 · https://opendua.org/dua/before-performing-ablution
+G14-1 · 0–19148 · https://opendua.org/dua/completing-ablution-1
+G14-2 · 0–12806 · https://opendua.org/dua/completing-ablution-2
+G15-1 · 0–133746 · https://opendua.org/dua/going-to-the-mosque
+G16-1 · 0–31421 · https://opendua.org/dua/entering-the-mosque
+G17-1 · 0–22619 · https://opendua.org/dua/leaving-the-mosque
+G18-1 · 0–5811 · https://opendua.org/dua/hearing-the-athan-call-to-prayer-1
+G18-2 · 0–34659 · https://opendua.org/dua/hearing-the-athan-call-to-prayer-2
+G21-1 · 0–13760 · https://opendua.org/dua/breaking-the-fast-1
+G22-1 · 0–1898 · https://opendua.org/dua/before-eating-1
+G22-2 · 0–4246 · https://opendua.org/dua/before-eating-1
+G23-1 · 0–14851 · https://opendua.org/dua/after-eating-1
+G24-1 · 0–9679 · https://opendua.org/dua/a-dinner-guests-invocation-for-his-host
+G25-1 · 4500–25430 · https://opendua.org/dua/riding-in-a-vehicle-or-on-an-animal
+G26a · 0–7500 · https://opendua.org/dua/traveling
+G28-1 · 0–8649 · https://opendua.org/dua/residents-invocations-for-the-traveler-1
+G29-1 · 0–8695 · https://opendua.org/dua/a-layover-stopping-along-the-way-on-the-journey
+G30-1 · 0–18496 · https://opendua.org/dua/traveling
+G30-2 · 0–46309 · https://opendua.org/dua/returning-from-a-journey
+G31-2 · 0–2894 · https://opendua.org/dua/sneezing
+G31-3 · 0–4889 · https://opendua.org/dua/sneezing
+G32-1 · 0–5414 · https://opendua.org/dua/visiting-the-sick-2
+G33-1 · 0–2270 · https://opendua.org/dua/when-you-feel-a-pain-in-your-body
+G33-2 · 2340–10957 · https://opendua.org/dua/when-you-feel-a-pain-in-your-body
+G34-1 · 0–20315 · https://opendua.org/dua/times-of-worry-and-grief-2
+G35-1 · 0–34428 · https://opendua.org/dua/anguish-1
+G36-1 · 0–13458 · https://opendua.org/dua/when-you-find-something-becoming-difficult-for-you
+
+Qur’an recitation alignment data
+
+quran-align · Copyright (c) 2016 Collin Fair
+https://github.com/cpfair/quran-align/releases/tag/release-2016-11-24
+CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/
+The timing data was filtered, adjusted for source recordings, mapped to local word indices and compressed. Provided without warranty.
+
+Reciters Timing Data V2 · Yazan Baker
+https://github.com/yazanbaker94/reciters-timing-data-V2
+Audio sources · EveryAyah.com
+Text used for alignment · Tanzil.net
+Free for personal, educational, and commercial use. Please credit the original audio sources.
+Segments have been filtered, adapted and compressed for local playback.
+
+Quran Word Timings (github.com/muslimappuz/quran-word-timings)
+https://github.com/muslimappuz/quran-word-timings/tree/3eec89992959b71f16e189073ac2d7091a99e6f6
+CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/
+Selected timing intervals were mapped to local word indices, adjusted for
+recording and clip boundaries, combined with local measurements and compressed.
+
+Al-Baqarah 2:220 · Maher Al-Muaiqly · Hafs ‘an Asim, mujawwad
+Recording and word timings from MP3Quran.net (maher-muaiqly/r3).
+https://api.mp3quran.net/v4/recitations/maher-muaiqly/r3/surahs/2/clip?ayah=220
+https://www.mp3quran.net/eng/contact-us
+The clip is unchanged. Word boundaries were checked against the audio and adjusted.
+
+Al Imran 3:12 · Saad Al-Ghamdi · Hafs ‘an Asim, murattal
+MP3Quran.net (saad-ghamdi/r1) · https://server7.mp3quran.net/s_gmd/003.mp3
+https://api.mp3quran.net/v4/recitations/saad-ghamdi/r1/surahs/3/word-timings?ayah=12
+https://www.mp3quran.net/eng/contact-us
+Excerpt from the continuous recording (202.340–213.650 s). The edges
+were faded over 15 ms in the pauses and the excerpt was re-encoded.
+Word boundaries were measured on the local file.
