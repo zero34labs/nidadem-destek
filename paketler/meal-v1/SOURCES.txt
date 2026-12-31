@@ -1,0 +1,55 @@
+Nidadem · Qur’an translations
+
+Publisher and source: QuranEnc.com · https://quranenc.com/
+Terms of re-publication: https://quranenc.com/en/home/about/terms-policies
+Please report translation remarks to the publisher, QuranEnc.com.
+
+Each gzip file includes the edition details, 6,236 verses and the accompanying footnotes. The translation and footnotes are reproduced unchanged.
+
+bn.json.gz · Bengali Translation - Rowwad Translation Center · v1.1.4
+https://quranenc.com/en/browse/bengali_rwwad/
+SHA-256 868d8c7512c013e3db63e04cb77fa0e1a0baac2a776fe3d8512af7cc02ad52bb
+
+de.json.gz · German Translation - Rowwad Translation Center · v1.0.16
+https://quranenc.com/en/browse/german_rwwad/
+SHA-256 5cff640f7d79c02fd1d7f56134a9abd3479c72965a9e2f8a0ec2b026f071bf8d
+
+es.json.gz · Spanish Translation - Isa Garcia · v1.0.3
+https://quranenc.com/en/browse/spanish_garcia/
+SHA-256 19fcb3267031f1ff3b2194f9acdf5f01c405ed47847df4dd9197747ca2432f0d
+
+fr.json.gz · French Translation - Rachid Maach · v1.0.6
+https://quranenc.com/en/browse/french_rashid/
+SHA-256 2a58889442adf4a20332f3b7fd14e7d1220b609def8969d457acde3024d3aa9d
+
+hi.json.gz · Hindi Translation - Azizul Haq Al-Omari · v1.1.5
+https://quranenc.com/en/browse/hindi_omari/
+SHA-256 5b14f180d38977146af68ec05cc2a91397d56eaa08d504f2c3b8e1c86499ce3d
+
+id.json.gz · Indonesian Translation - Ministry of Religious Affairs · v1.0.1
+https://quranenc.com/en/browse/indonesian_affairs/
+SHA-256 e9d3f499a55a1df8e85f024f2b6b15ff22c1f38a4c49e326dff5fce4606f7294
+
+nl.json.gz · Dutch Translation - Rowwad Translation Center · v2.0.10
+https://quranenc.com/en/browse/dutch_center/
+SHA-256 23095dbdfe0d2767e75b33fc254e9cb4506eb3a443c9628e88f55f0dc88dfe57
+
+pt.json.gz · Portuguese Translation - Helmi Nasr · v1.4.1
+https://quranenc.com/en/browse/portuguese_nasr/
+SHA-256 3ac4c00bcc6e1910ea2c9d5e191c100165e4e746d3b589f41818508b51183d65
+
+ro.json.gz · Romanian Translation - Islam4ro.com · v1.0.5
+https://quranenc.com/en/browse/romanian_project/
+SHA-256 9c837a710fc43775d7976619be7bf6c0d190315ddfbdef27e6f2a549ac103d61
+
+uk.json.gz · Ukrainian Translation - Mikhailo Yakubovych · v1.0.2
+https://quranenc.com/en/browse/ukrainian_yakubovych/
+SHA-256 66f2309b688e7d9a0c8bea613535230ad7bcf296b14c8be8705b7a4781a85611
+
+ur.json.gz · Urdu Translation - Muhammad Junagarhi · v1.1.3
+https://quranenc.com/en/browse/urdu_junagarhi/
+SHA-256 abe2a6fdc86aaff50d000263c083bf1e494151f339b132a6809f17d61c7b31e7
+
+zh.json.gz · Chinese Translation - Muhammad Suleiman · v1.0.8
+https://quranenc.com/en/browse/chinese_suliman/
+SHA-256 da1e11b1711f6e547c908bc8a4656d66053a76feec2c9d7d3e34d5b0d5cb8d67
